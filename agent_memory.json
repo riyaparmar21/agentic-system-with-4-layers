@@ -1,0 +1,43 @@
+{
+  "preferences": {
+    "name": "riya",
+    "location": "india",
+    "time_availability_hours_per_week": 20.0,
+    "preferred_work_style": "pomodoro",
+    "favorite_topics": [
+      "dsa"
+    ]
+  },
+  "tasks": [
+    {
+      "task_id": "dde0c028-855d-4c50-9e44-ab2bcf9b19fc",
+      "goal": "Prepare for ISRO ICRB 2025 computer science topics in 6 weeks",
+      "preferences": {
+        "name": "riya",
+        "location": "india",
+        "time_availability_hours_per_week": 20.0,
+        "preferred_work_style": "pomodoro",
+        "favorite_topics": [
+          "none"
+        ]
+      },
+      "timestamp": "2025-10-16 14:43:03.047629",
+      "plan_summary": "Plan with 4 steps, est 20.0 hrs"
+    },
+    {
+      "task_id": "ceb398e3-f3d8-4a9d-b0e3-a110b5d7b378",
+      "goal": "Prepare for ISRO ICRB 2025 computer science topics in 6 weeks",
+      "preferences": {
+        "name": "riya",
+        "location": "india",
+        "time_availability_hours_per_week": 20.0,
+        "preferred_work_style": "pomodor",
+        "favorite_topics": [
+          "none"
+        ]
+      },
+      "timestamp": "2025-10-16T14:58:49.358864+00:00",
+      "plan_summary": "Plan with 4 steps, est 20.0 hrs"
+    }
+  ]
+}

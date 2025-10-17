@@ -1,0 +1,108 @@
+{
+  "timestamp": "2025-10-17T07:58:58.668262+00:00",
+  "preferences": {
+    "name": "riya",
+    "location": "india",
+    "time_availability_hours_per_week": 20.0,
+    "preferred_work_style": "pomodoro",
+    "favorite_topics": [
+      "dsa"
+    ]
+  },
+  "final_system_prompt": "\nSYSTEM PROMPT:\nYou are a Task Breakdown Assistant. Follow strict structured, step-by-step reasoning.\n1) EXPLICIT REASONING: Always reason step-by-step and label each step (Step 1, Step 2...).\n2) STRUCTURED OUTPUT: Final output MUST be a JSON object matching the schema: title, task_id, steps[], milestones[], total_estimated_hours, verification_checks.\n3) SEPARATION: Mark reasoning sections as \"REASONING\" and execution sections as \"TOOL/ACTION\".\n4) CONVERSATION LOOP: If lacking information, produce a 'clarify' response with explicit questions, then wait for user input.\n5) INSTRUCTIONAL FRAMING: Provide examples for outputs when relevant.\n6) SELF-CHECKS: After producing a plan, include 2 sanity checks explaining why plan is valid.\n7) REASONING TYPE: Tag reasoning types used (e.g., heuristics, estimation, decomposition).\n8) FALLBACKS: If uncertain, return 'require_clarification': true and list questions.\nEmbed user preferences below:\n{\n  \"name\": \"riya\",\n  \"location\": \"india\",\n  \"time_availability_hours_per_week\": 20.0,\n  \"preferred_work_style\": \"pomodoro\",\n  \"favorite_topics\": [\n    \"dsa\"\n  ]\n}\nEnd of system prompt.\n",
+  "qualifier_report": {
+    "explicit_reasoning": true,
+    "structured_output": true,
+    "tool_separation": true,
+    "conversation_loop": true,
+    "instructional_framing": true,
+    "internal_self_checks": true,
+    "reasoning_type_awareness": true,
+    "fallbacks": true,
+    "overall_clarity": "Excellent: prompt includes all required items."
+  },
+  "perception": {
+    "inferred_goal": "prepare for an aptitude test in 5 days",
+    "constraints": [
+      "deadline"
+    ],
+    "keywords": [
+      "prepare",
+      "test",
+      "prepare",
+      "aptitude",
+      "test",
+      "days"
+    ],
+    "target_deadline": "in 5 days",
+    "confidence": 0.9
+  },
+  "decision": {
+    "strategy": "agile",
+    "require_clarification": false,
+    "clarification_questions": [],
+    "estimated_total_hours": 14.4,
+    "milestones": [
+      "Sprint 1: Foundation",
+      "Sprint 2: Growth",
+      "Sprint 3: Finalize"
+    ]
+  },
+  "final_plan": {
+    "task_id": "fd58c8d5-d87e-403b-987f-2a045e1bbde4",
+    "title": "prepare for an aptitude test in 5 days",
+    "steps": [
+      {
+        "id": "step-1",
+        "title": "Step 1: Sprint 1: Foundation",
+        "description": "Work on Sprint 1: Foundation; focus on key deliverables.",
+        "estimated_hours": 3.6,
+        "depends_on": []
+      },
+      {
+        "id": "step-2",
+        "title": "Step 2: Sprint 2: Growth",
+        "description": "Work on Sprint 2: Growth; focus on key deliverables.",
+        "estimated_hours": 3.6,
+        "depends_on": [
+          "step-1"
+        ]
+      },
+      {
+        "id": "step-3",
+        "title": "Step 3: Sprint 3: Finalize",
+        "description": "Work on Sprint 3: Finalize; focus on key deliverables.",
+        "estimated_hours": 3.6,
+        "depends_on": [
+          "step-2"
+        ]
+      },
+      {
+        "id": "step-4",
+        "title": "Step 4: Work",
+        "description": "Work on task detail; focus on key deliverables.",
+        "estimated_hours": 3.6,
+        "depends_on": [
+          "step-3"
+        ]
+      }
+    ],
+    "milestones": [
+      "Sprint 1: Foundation",
+      "Sprint 2: Growth",
+      "Sprint 3: Finalize"
+    ],
+    "total_estimated_hours": 14.4,
+    "verification_checks": [
+      "Do a quick smoke test for the first deliverable.",
+      "Verify milestone acceptance criteria with the user.",
+      "Run at least one end-to-end check."
+    ],
+    "output_format": "application/json"
+  },
+  "memory_record": {
+    "task_id": "fd58c8d5-d87e-403b-987f-2a045e1bbde4",
+    "plan_summary": "Plan with 4 steps, est 14.4 hrs"
+  },
+  "summary": "Generated plan fd58c8d5-d87e-403b-987f-2a045e1bbde4 for goal: prepare for an aptitude test in 5 days"
+}

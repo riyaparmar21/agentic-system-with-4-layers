@@ -1,0 +1,52 @@
+{
+  "task_id": "fd58c8d5-d87e-403b-987f-2a045e1bbde4",
+  "title": "prepare for an aptitude test in 5 days",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Step 1: Sprint 1: Foundation",
+      "description": "Work on Sprint 1: Foundation; focus on key deliverables.",
+      "estimated_hours": 3.6,
+      "depends_on": []
+    },
+    {
+      "id": "step-2",
+      "title": "Step 2: Sprint 2: Growth",
+      "description": "Work on Sprint 2: Growth; focus on key deliverables.",
+      "estimated_hours": 3.6,
+      "depends_on": [
+        "step-1"
+      ]
+    },
+    {
+      "id": "step-3",
+      "title": "Step 3: Sprint 3: Finalize",
+      "description": "Work on Sprint 3: Finalize; focus on key deliverables.",
+      "estimated_hours": 3.6,
+      "depends_on": [
+        "step-2"
+      ]
+    },
+    {
+      "id": "step-4",
+      "title": "Step 4: Work",
+      "description": "Work on task detail; focus on key deliverables.",
+      "estimated_hours": 3.6,
+      "depends_on": [
+        "step-3"
+      ]
+    }
+  ],
+  "milestones": [
+    "Sprint 1: Foundation",
+    "Sprint 2: Growth",
+    "Sprint 3: Finalize"
+  ],
+  "total_estimated_hours": 14.4,
+  "verification_checks": [
+    "Do a quick smoke test for the first deliverable.",
+    "Verify milestone acceptance criteria with the user.",
+    "Run at least one end-to-end check."
+  ],
+  "output_format": "application/json"
+}
